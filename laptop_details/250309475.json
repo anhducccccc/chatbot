@@ -1,0 +1,185 @@
+{
+  "sku": "250309475",
+  "name": "Máy tính Apple MacBook Air 13.6 inch (M3/8CPU/10GPU/24GB/512GB) - Đen (MC8Q4SA/A)",
+  "displayName": "Apple MacBook Air M3 13.6 inch (8CPU/ 10GPU/ 24GB/ 512GB)",
+  "imageUrl": "https://lh3.googleusercontent.com/L6GpA5QpYCKS1PeFwpmXqPLb55s7HriSJY87XT8S_hbT2AZmt4hSxqyliCmUTcjFnZXHpBGwEL0tA-cUosOsBbDpFJJE45c",
+  "images": [],
+  "brand": {
+    "code": "apple",
+    "name": "Apple",
+    "logo": "",
+    "id": 11707
+  },
+  "categories": [
+    {
+      "code": "NH05",
+      "name": "Apple",
+      "id": 386099,
+      "isAdult": false
+    },
+    {
+      "code": "NH05-01",
+      "name": "Máy tính Apple",
+      "id": 386233,
+      "isAdult": false
+    },
+    {
+      "code": "NH05-01-01",
+      "name": "Macbook",
+      "id": 386234,
+      "isAdult": false
+    },
+    {
+      "code": "NH05-01-01-01",
+      "name": "Macbook",
+      "id": 386235,
+      "isAdult": false
+    }
+  ],
+  "shortDescription": null,
+  "description": "",
+  "highlight": null,
+  "prices": {
+    "supplierRetailPrice": "34290000",
+    "terminalPrice": "34290000",
+    "latestPrice": "27990000",
+    "discountAmount": "6300000",
+    "discountPercent": 18.37,
+    "sellPrice": "34290000",
+    "minLatestPrice": "27990000",
+    "maxLatestPrice": "27990000",
+    "bestComboDiscount": "200000",
+    "bestSelectablePromotionId": 1102965,
+    "promotionPrices": [
+      {
+        "latestPrice": "27990000",
+        "discountAmount": "6300000",
+        "discountPercent": 18.37,
+        "minLatestPrice": "27990000",
+        "maxLatestPrice": "27990000",
+        "customerTierCodes": []
+      }
+    ]
+  },
+  "promotions": [
+    {
+      "id": 1102965,
+      "isDefault": false,
+      "condition": {
+        "coupon": "",
+        "orderValueMin": null,
+        "orderValueMax": null,
+        "blockSize": 1,
+        "minQuantity": 1,
+        "blockSizeDecimal": 1,
+        "minQuantityDecimal": 1,
+        "groupBuyInfo": null
+      },
+      "benefit": {
+        "discount": {
+          "percent": 0,
+          "maxAmount": 0,
+          "flat": 6300000,
+          "maxAmountPerOrder": null,
+          "finalMoney": null
+        },
+        "gifts": [],
+        "voucher": null,
+        "bulkDiscount": null
+      },
+      "applyOn": "product",
+      "description": "[Xin phê duyệt] - Đề xuất thanh lý Mac OS",
+      "endTimestampSec": "1767200399",
+      "name": "2025 | Thanh lý Mac OS (có giới hạn SL) 30",
+      "type": "product",
+      "landing": null,
+      "maxTierBenefit": null
+    },
+    {
+      "id": 1253815,
+      "isDefault": true,
+      "condition": {
+        "coupon": "",
+        "orderValueMin": null,
+        "orderValueMax": null,
+        "blockSize": 1,
+        "minQuantity": 1,
+        "blockSizeDecimal": 1,
+        "minQuantityDecimal": 1,
+        "groupBuyInfo": null
+      },
+      "benefit": {
+        "discount": null,
+        "gifts": [],
+        "voucher": {
+          "name": "Mã giảm thêm 200.000đ cho một số máy in Canon",
+          "quantity": 1,
+          "maxQuantity": 10000
+        },
+        "bulkDiscount": null
+      },
+      "applyOn": "product",
+      "description": "Mã giảm thêm 200.000đ cho một số máy in Canon",
+      "endTimestampSec": "1761929998",
+      "name": "Quý 3 2025 | Ưu đãi máy in Canon khi mua kèm Laptop/Macbook - Mã SMS (update 20/10)",
+      "type": "product",
+      "landing": null,
+      "maxTierBenefit": null
+    },
+    {
+      "id": 1236313,
+      "isDefault": true,
+      "condition": {
+        "coupon": "",
+        "orderValueMin": null,
+        "orderValueMax": null,
+        "blockSize": 1,
+        "minQuantity": 1,
+        "blockSizeDecimal": 1,
+        "minQuantityDecimal": 1,
+        "groupBuyInfo": null
+      },
+      "benefit": {
+        "discount": null,
+        "gifts": [],
+        "voucher": {
+          "name": "Mã giảm thêm 200.000đ cho phần mềm Microsoft 365 Personal, Microsoft 365 Family",
+          "quantity": 1,
+          "maxQuantity": 10000
+        },
+        "bulkDiscount": null
+      },
+      "applyOn": "product",
+      "description": "Mã giảm thêm 200.000đ cho phần mềm Microsoft 365 Personal, Microsoft 365 Family",
+      "endTimestampSec": "1767200398",
+      "name": "OCT 2025 | Tặng coupon ontop 200K Microsoft khi mua kèm Laptop/PC/Mac - Mã SMS",
+      "type": "product",
+      "landing": null,
+      "maxTierBenefit": null
+    }
+  ],
+  "attributeGroups": [],
+  "attributes": [],
+  "warranty": {
+    "months": 12,
+    "description": ""
+  },
+  "status": {
+    "sellingCode": "",
+    "sellable": true
+  },
+  "seller": {
+    "id": 1,
+    "name": "Phong Vũ",
+    "displayName": "CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ PHONG VŨ",
+    "logo": "https://lh3.googleusercontent.com/qOnchEYD7No58bjEQs5pf_05IV-0DmoaCmEFXD007VHs5cn16LZ6PC98IlY3OiBL9UXsEwNzwiVHRrvSDMQ"
+  },
+  "provider": {
+    "id": 1,
+    "name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ PHONG VŨ",
+    "logo": "https://lh3.googleusercontent.com/qOnchEYD7No58bjEQs5pf_05IV-0DmoaCmEFXD007VHs5cn16LZ6PC98IlY3OiBL9UXsEwNzwiVHRrvSDMQ",
+    "slogan": ""
+  },
+  "slug": "macbook-air-13-m3-8-cpu-10-gpu-24gb-512gb",
+  "canonical": "macbook-air-13-m3-8-cpu-10-gpu-24gb-512gb--p629609"
+}
